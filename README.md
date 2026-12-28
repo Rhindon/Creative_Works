@@ -8,6 +8,8 @@ So, when it comes to getting an idea out of my head and into some semblance of r
 
 Despite what my supportive mom says, I'm not much of an artist. I can sketch, at best. Still, I lack the training and insight to express my imagination through pictures (and thus save a few thousand words for another time). So these handfuls of sketches, pixel art, and videos are my amateur efforts at conveying ideas one image at a time.
 
+This section covers some of my additional work as a creative type
+
 ## Xion Developers Group (XDG)
 
 ![XDG Logo Comparison](videos/Logo_Videos/XDG_Logo_New.png)  
@@ -93,9 +95,25 @@ I've had no real prior training or experience. I've watched videos and read tuto
 
 ### Project Overview
 
+_Buster's Escape_ is a title I designed based on the limitations of the Nintendo GameBoy, specifically its graphics display. All four shades of its monochrome color plus one bonus color I gave myself.
+
+The game focuses on Buster, a ghost happily haunting a mansion long-since abandoned for an untold number of decades. He doesn't need anyone to scare. He's extremely content doing ghostly things - floating through walls, playing peek-a-BOO, howling ominously throughout the halls - with absolutely no one there to haunt. He's easily amused just by himself.
+
+Everything is good until the Ghost Hunters show up! Armed with high-tech anti-phantasm gear, Buster has to escape, but his ghostly body can only phase through certain kinds of material, and the walls of the entire house are made of just the kind he can't get through. So he has to navigate throughout his giant home-turned-prison if he wants to live to haunt another night.
+
+Buster can howl to stun his enemies with fear, phase through certain walls, fly swiftly through a room, and even possess a Hunter for a short time to maneuver through heavily guarded areas.
+
 ### My Artistic Background at the Time
 
+Before this project, I had never attempted high-quality pixel art before. While I have drawn very simple images to represent objects in other projects, working towards the quality of work found on Nintendo GameBoy titles of old was a step toward the big leagues and I was like a little league walk-on.
+
+Although I had never taken any formal art lessons, least of which would have included pixel art, I had read various social media posts about pixel art principles and watched various video game art videos. I had _a little_ notion of what to do. But through trial and error, what I was able to accomplish thus far I learned on my own.
+
 ### Character Design and Development
+
+The premise of the game takes some loose inspiration from the _Ghost Busters_ cartoon (based on the hit movie franchise)...but flips it on its head. The Ghost Hunters are a paramilitary sort and they don't care that Buster is a harmless phantasm. Mischievous, but he wouldn't hurt a soul...literally. Rather than making a straight-up action game, I wanted the rooms and the patrols of the Hunters to be the main obstacles that Buster had to "solve" by way of stealth, calculated howling stuns, or even body possession! So Buster would have to use his extensive knowledge of his home as well as his enemies to his advantage.
+
+Buster initially started out as a kind of sad-looking ghost until a friend in the Christian game development community took a crack at some character design sketches and gave him more of an attitude. Now Buster's still not out to hurt anyone, but he's not about playing nice anymore.
 
 ### Character Animation
 
