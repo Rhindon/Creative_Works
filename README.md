@@ -119,7 +119,11 @@ Buster initially started out as a kind of sad-looking ghost until a friend in th
 
 It's one thing, I quickly learned, to draw a reasonably successful pixel art image. It's another thing to animate it. And it's one thing to animate a thing and another to make it look good. I think I did well, but I surely have a long way to go. Still, I'm very proud of the work I've done. I would love to further touch up these animations when I resume work on this project. For now, I think they're more than sufficient.
 
+#### Buster's Attitude
 
+Buster's attitude is a mixture of harmless mischief and snarky attitude. He won't hurt you, but he doesn't mind some comical hijinks at your expense. Despite all my files, I couldn't find a better display of the animations for his body that I had done. Thankfully, I had a video that showed Buster's more mischievous side when he goes invisible.
+
+<img src="images/Busters_Escape/Busters_Attitude_Closeup.gif" width="50%">
 
 ### Environmental Design
 
