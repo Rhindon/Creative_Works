@@ -1,37 +1,77 @@
-# CREATIVE WORKS
+# Creative Works
 
-Creativity isn't limited to making games. It's also about finding interesting ways to communicate ideas, tell stories, and bring imagined worlds to life.
+## Introduction
 
-This repository showcases selected creative experiments, promotional materials, and other projects I've developed or helped bring together.
+Anyone who knows me well knows that I am verbose. With ADHD (allegedly) in the mix, it's amazing I can get to the point of anything I'm talking about. And keeping focused? Well, that's a hit or a miss. I have a waffle brain with spaghetti wiring and I have no idea what "organized" means.
 
-## Video Projects
+So, when it comes to getting an idea out of my head and into some semblance of relatability to my captive (captured? captivated?) audience - don't worry, I feed them food and water, twice daily - it is a challenge. Even this very introduction is a test of self-editing. With all the interconnected ideas I have for any given game or story or other creative work, getting the consice, coherent, and currated collection of thoughts out to my audience before they lose all consciousness is a calculated effort. ("C" what I did there?)
 
-### Buster's Escape
+Despite what my supportive mom says, I'm not much of an artist. I can sketch, at best. Still, I lack the training and insight to express my imagination through pictures (and thus saving a few thousand words for another time). So these handfuls of sketches, pixel art, and vidoes are my amateur efforts at conveying ideas one image at a time.
 
-#### Buster's Escape — Musical Theme Promo
+## Xion Developers Group (XDG)
 
-An early promotional video showcasing an original musical theme a friend composed for *Buster's Escape*, one of my original video game concepts.
+### The Identity Behind My Work
 
-The presentation offers an introduction to the game's musical identity and atmosphere.
+### Logo Design and Evolution
 
-[View Buster's Theme Promo](videos/2024-04-30%2001%20Buster%27s%20Theme%20promo.mp4)
+### Logo Animations
 
-#### Buster's Escape — Abilities Showcase
+- Original Animation
+- Animation 01
+- Animation 02
+- Animation 03
 
-A work-in-progress promotional video introducing some of Buster's ghostly abilities as he navigates his home while avoiding ghost hunters.
+### Development and Technical Challenges
 
-The video was created to communicate aspects of the game's proposed mechanics and demonstrate its creative direction.
+---
 
-[View Buster's Abilities Showcase](videos/2024-05-14%2001%20Buster%27s%20abilities%20WIP.mp4)
+## Boi & Gurl
+
+### The Heart Behind the Characters
+
+### Visual Storytelling
+
+### Artwork Gallery
+
+---
+
+## Pixel Art with Aseprite
+
+### Expanding My Creative Skills
+
+### Learning Resources
+
+### Shading and Lighting Exercises
+
+### Repurposing Geometric Primitives
+
+### Artwork Gallery
+
+---
+
+## Buster's Escape
+
+### Project Overview
+
+### My Artistic Background at the Time
+
+### Character Design and Development
+
+### Character Animation
+
+### Environmental Design
+
+### Lighting and Atmospheric Effects
+
+### Promotional Videos
+
+- Buster's Musical Theme
+- Buster's Abilities Showcase
+
+### Creative Contributions and Collaborations
+
+---
 
 ## Game Design & Development
 
-My larger game-design portfolio includes completed projects, technical experiments, original concepts, and interconnected fictional worlds.
-
-For details about these projects, including gameplay design, development challenges, and supporting documentation, visit my [Game Projects repository](https://github.com/Rhindon/Game_Projects).
-
-## About This Collection
-
-I intend to use this repository for creative work that doesn't necessarily belong in a game's technical documentation, including promotional presentations, storytelling experiments, visual concepts, and other forms of creative expression.
-
-The collection will expand as additional material becomes ready to share.
+[Explore My Game Projects](https://github.com/Rhindon/Game_Projects)
