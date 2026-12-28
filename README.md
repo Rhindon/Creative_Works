@@ -37,17 +37,32 @@ Truth be told, I didn't design the current XDG logo. A good friend and fellow in
 - [XDG Animation with depth perception](videos/Logo_Videos/XDG_Logo_Animation_02.mp4)
 - [XDG Animation with epic arrangement](videos/Logo_Videos/XDG_Logo_Animation_03.mp4)
 
-### Development and Technical Challenges
-
 ---
 
 ## Boi & Gurl
 
 ### The Heart Behind the Characters
 
+Boi & Gurl are blobs. Boyfriend and girlfriend. Adventurers.
+
+This duo is an inseparable pair of polar opposites. Boi is absent-minded. Gurl is focused. Boi is easily amused and distracted. Gurl is content to sit all day and then watch the sun set. But the two love and adore each other dearly. Boi knows how to get serious (if you mess with his blog, the "gloves" come off). And Gurl delights in Boi's shenanigans (even if that means getting him out of his own messes on occasion).
+
+Originally created as an expression of my oddball sense of humor while working in a retail store cafe, I would leave these little comics for my boss who would open the cafe in the mornings. She was a hard worker and under a lot of stress, so I created these comics to make her laugh. (She kept every single one.)
+
+Eventually, I incorporated more of my faith into the pair, using their quirks as very subtle ways to illustrate the Biblical commands for husbands to love their wives, and wives to honor their husbands, and for both spouses to submit to one another (Ephesians 5). Boi's antics can sometimes annoy Gurl, as he doesn't always think about the consequences of his choices before he makes them. But she never belittles him. She still wants him to be playful and adventurous...just less careless. And Gurl can sometimes feel like a drag to Boi, as she'd most often love to just sit around and watch people and as life goes on. But Boi knows that she just likes to observe and he never pushes her to do things she doesn't want to. They know how to encourage the best in each other without diminishing the qualities that they respect.
+
 ### Visual Storytelling
 
+From those original sketches, I fleshed out little moments, like snapshots, of the two interacting. There never was a full story. It was just the two of them going from one moment to the next, every instant an adventure.
+
+However, it is my plan to take this pair and give them a full adventure in a video game that takes their complementary natures and gives them special abilities to overcome a horde of baddies eager to destroy their relationship to its core.
+
 ### Artwork Gallery
+
+<img src="images/Boi_and_Gurl/Boi_and_Gurl_01.jpg" width="50%" alt="Boi & Gurl Title"><img src="images/Boi_and_Gurl/Boi_and_Gurl_02_danger.jpg" width="50%" alt="Big Monster Attack">  
+<img src="images/Boi_and_Gurl/Boi_and_Gurl_03_protect.jpg" width="50%" alt="Boi guards Gurl"><img src="images/Boi_and_Gurl/Boi_and_Gurl_04_honor.jpg" width="50%" alt="Gurl stands up for Gurl">  
+<p align="center"><img src="images/Boi_and_Gurl/Boi_and_Gurl_05_love.jpg" width="50%" alt="Boi & Gurl Together"></p>
+
 
 ---
 
