@@ -79,11 +79,13 @@ I've had no real prior training or experience. I've watched videos and read tuto
 
 ### Shading and Lighting Exercises
 
-<img src="images/Pixel_Art_with_Aseprite/2022-01-22_01_Shadow_Practice.png" width="50%" atl="Basic shadow details on 3D objects"><img src="images/Pixel_Art_with_Aseprite/2022-01-22_01_Shadow_Practice_Penguin.png" width="50%" atl="Shadow practice on a penguin">
+<img src="images/Pixel_Art_with_Aseprite/2022-01-22_01_Shadow_Practice.png" width="15%" atl="Basic shadow details on 3D objects"><img src="images/Pixel_Art_with_Aseprite/2022-01-22_02_Shadow_Practice_Penguin.png" width="15%" atl="Shadow practice on a penguin">
 
 ### Repurposing Geometric Primitives
 
-### Artwork Gallery
+<img src="images/Pixel_Art_with_Aseprite/Cherries.png" atl="Two spheres as cherries">  
+<img src="images/Pixel_Art_with_Aseprite/Ice_Cream_Cone.png" atl="A sphere and cone as an ice cream cone melting">  
+<img src="images/Pixel_Art_with_Aseprite/Robot.png" atl="Dome and block as a fallen robot">
 
 ---
 
