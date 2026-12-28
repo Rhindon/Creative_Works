@@ -63,14 +63,19 @@ However, it is my plan to take this pair and give them a full adventure in a vid
 <img src="images/Boi_and_Gurl/Boi_and_Gurl_03_protect.jpg" width="50%" alt="Boi guards Gurl"><img src="images/Boi_and_Gurl/Boi_and_Gurl_04_honor.jpg" width="50%" alt="Gurl stands up for Gurl">  
 <p align="center"><img src="images/Boi_and_Gurl/Boi_and_Gurl_05_love.jpg" width="50%" alt="Boi & Gurl Together"></p>
 
-
 ---
 
 ## Pixel Art with Aseprite
 
 ### Expanding My Creative Skills
 
+I have always known that I had to be more than the "idea guy". I could have the greatest idea in the world for a video game, but I couldn't sit in the comfy chair, dictating design direction and not actually _contributing_ anything. So, in the long lesson of becoming a disciplined and knowledgeable game designer, I set to work to learn the basics of pixel art. After a successful - if I do say so, myself - initial work on a GameBoy-styled game called _Buster's Escape_ (see more below), I decided to actually work on building my skills in that realm. And it seemed fitting since the history of video games was built on pixel art.
+
+I've had no real prior training or experience. I've watched videos and read tutorial posts by pixel artists, but never had any structured learning. So, I bought a book and got to work. (...I...uh...still need to _finish_ it.)
+
 ### Learning Resources
+
+<img src="Make_Your_Own_Pixel_Art_book.jpg" width="50%" atl="Make Your Own Pixel Art by Jennifer Dawe and Matthew Humphries">
 
 ### Shading and Lighting Exercises
 
