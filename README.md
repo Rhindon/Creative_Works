@@ -125,6 +125,16 @@ Buster's attitude is a mixture of harmless mischief and snarky attitude. He won'
 
 <img src="images/Busters_Escape/Busters_Attitude_Closeup.gif" width="50%">
 
+#### Ghost Hunters on Patrol
+
+If I thought designing and animating Buster was tricky, I was in for a shock when I first started working on the first type of Ghost Hunters. With an intentionally limited color palette, a small resolution, and a very naive starting point for doing pixel art, it was a serious learn-as-I-go process. The basic Hunter had several iterations before I settled on what I felt was a solid look for the soldiers.
+
+![Ghost Hunter dev progress](images/Busters_Escape/2018-02-28_04_BE_Ghost_Hunter_design_progress.png)
+
+But I wasn't done yet. I wanted to give them as much detail as I could fit into character. I was going to push the limits of what I thought I could do as a wanna-be pixel artist. So, I did!
+
+<img src="images/Busters_Escape/Ghost_Hunter_Walk_Cycle.gif">
+
 ### Environmental Design
 
 ### Lighting and Atmospheric Effects
