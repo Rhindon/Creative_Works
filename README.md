@@ -77,17 +77,17 @@ I've had no real prior training or experience. I've watched videos and read tuto
 
 ### Learning Resources
 
-<img src="images/Pixel_Art_with_Aseprite/Make_Your_Own_Pixel_Art_book.jpg" width="50%" alt="Make Your Own Pixel Art by Jennifer Dawe and Matthew Humphries"><img src="images/Pixel_Art_with_Aseprite/Aseprite_Logo.jpg" width="50%" atl="Aseprite.org Logo">
+<img src="images/Pixel_Art_with_Aseprite/Make_Your_Own_Pixel_Art_book.jpg" width="50%" alt="Make Your Own Pixel Art by Jennifer Dawe and Matthew Humphries"><img src="images/Pixel_Art_with_Aseprite/Aseprite_Logo.jpg" width="50%" alt="Aseprite.org Logo">
 
 ### Shading and Lighting Exercises
 
-<img src="images/Pixel_Art_with_Aseprite/2022-01-22_01_Shadow_Practice.png" width="15%" atl="Basic shadow details on 3D objects"><img src="images/Pixel_Art_with_Aseprite/2022-01-22_02_Shadow_Practice_Penguin.png" width="15%" atl="Shadow practice on a penguin">
+<img src="images/Pixel_Art_with_Aseprite/2022-01-22_01_Shadow_Practice.png" width="15%" alt="Basic shadow details on 3D objects"><img src="images/Pixel_Art_with_Aseprite/2022-01-22_02_Shadow_Practice_Penguin.png" width="15%" alt="Shadow practice on a penguin">
 
 ### Repurposing Geometric Primitives
 
-<img src="images/Pixel_Art_with_Aseprite/Cherries.png" atl="Two spheres as cherries">  
-<img src="images/Pixel_Art_with_Aseprite/Ice_Cream_Cone.png" atl="A sphere and cone as an ice cream cone melting">  
-<img src="images/Pixel_Art_with_Aseprite/Robot.png" atl="Dome and block as a fallen robot">
+<img src="images/Pixel_Art_with_Aseprite/Cherries.png" alt="Two spheres as cherries">  
+<img src="images/Pixel_Art_with_Aseprite/Ice_Cream_Cone.png" alt="A sphere and cone as an ice cream cone melting">  
+<img src="images/Pixel_Art_with_Aseprite/Robot.png" alt="Dome and block as a fallen robot">
 
 ---
 
