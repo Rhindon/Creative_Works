@@ -155,16 +155,19 @@ The lightning effect wasn't _hard_, so much as it was tricky. How do I emulate a
 
 ### Promotional Videos
 
+These short videos document my amateur video editing skills. For most of my latest work, I've been using Microsoft's Clipchamp software to edit the videos. Earlier videos used other video capture software, such as Snagit.
+
 #### Buster's Musical Theme
 
 Written by a friend who loved "dinking around" on her keyboard, I asked her if she would like to help me write the melody for _Buster's Escape_. Despite lacking any professional tools, she watched some of my earlier gameplay footage, reviewed some classic GameBoy game songs, and came up with a little diddy that...it's just perfect. The lack of remastering - having captured the tune via her cell phone's mic - did not hinder the nostalgic feeling of what a classic action-puzzle game felt like back in the 80s and 90s.
 
 [_Buster's Escape_ Theme Song (YouTube video)](https://www.youtube.com/watch?v=8MbVRTwJNaM)
 
-- Buster's Abilities Showcase
+#### Buster's Abilities Showcase
 
-### Creative Contributions and Collaborations
+Rework on the project took place several years after my original attempts at making this game into a modern take on nostalgia. With a refinement to Buster's abilities, I put together a video along with some "dialogue" between me and Buster.
 
+[Buster's Ghostly Abilities (YouTube video)](https://www.youtube.com/watch?v=qcXKkjXkodE)
 ---
 
 ## Game Design & Development
