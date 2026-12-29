@@ -151,7 +151,7 @@ Two of the biggest technical feats I accomplished in early prototypes were simul
 
 The lightning effect wasn't _hard_, so much as it was tricky. How do I emulate a sudden flood of blinding light into a scene already limited by its own color palette? I think, if I remember right, it was the _timing_ of the flashes that I had to mess around with a lot. Lightning from outside and far away won't be as intense as, say, a sudden flash from your immediate vicinity. Doing color swaps on the wall and floor tiles proved to be easy enough, however. After that, it was just trial and error.
 
-<img src="images/Busters_Escape/Busters_Attitude.gif">
+<img src="images/Busters_Escape/Busters_Escape_Lightning_Mockup.gif">
 
 ### Promotional Videos
 
