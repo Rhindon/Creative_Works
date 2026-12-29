@@ -147,6 +147,12 @@ I was striving to strike that feeling of a dark, abandoned house while simultane
 
 ### Lighting and Atmospheric Effects
 
+Two of the biggest technical feats I accomplished in early prototypes were simulating lightning effects and candlelight on the walls. Construct 2's alpha settings allowed me to portray the candle halo effect with amazing results. And after adding some shape to the halo effect to account for the walls and floors, the effect landed perfectly. I sincerely don't know if I could do it any better.
+
+The lightning effect wasn't _hard_, so much as it was tricky. How do I emulate a sudden flood of blinding light into a scene already limited by its own color palette? I think, if I remember right, it was the _timing_ of the flashes that I had to mess around with a lot. Lightning from outside and far away won't be as intense as, say, a sudden flash from your immediate vicinity. Doing color swaps on the wall and floor tiles proved to be easy enough, however. After that, it was just trial and error.
+
+<img src="images/Busters_Escape/Busters_Attitude.gif">
+
 ### Promotional Videos
 
 - Buster's Musical Theme
