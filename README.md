@@ -131,11 +131,19 @@ If I thought designing and animating Buster was tricky, I was in for a shock whe
 
 ![Ghost Hunter dev progress](images/Busters_Escape/2018-02-28_04_BE_Ghost_Hunter_design_progress.png)
 
-But I wasn't done yet. I wanted to give them as much detail as I could fit into character. I was going to push the limits of what I thought I could do as a wanna-be pixel artist. So, I did!
+But I wasn't done yet. I wanted to give them as much detail as I could fit into the character. I was going to push the limits of what I thought I could do as a wanna-be pixel artist. So, I did!
 
 <img src="images/Busters_Escape/Ghost_Hunter_Walk_Cycle.gif">
 
 ### Environmental Design
+
+The environment has had similar challenges. Two primary challenges, actually.  
+- Making the floors and the "roof" spaces distinct. (Early iterations of the level design left my mom confused as to what was the floor and what was the top of the walls.)
+- Balancing a high amount of detail versus simplicity. Even though I had a limited color palette, I wanted to do the most I could possibly do with it. But I found in many cases, this actually worked against me.
+
+I was striving to strike that feeling of a dark, abandoned house while simultaneously making sure that necessary details were clearly visible. I found that using flat, bright colors for the floor, for example, did make the distinction between the floor, walls, and "ceiling" easier to read, but the bright, single-color floor just wasn't suitable for the dank vibe I wanted for the mansion. I found it extremely difficult to use the right colors (again, even harder when there are only a few of them to begin with!) to add detail and clearly describe the layout at a glance. And also to make sure the characters stood out, too!
+
+
 
 ### Lighting and Atmospheric Effects
 
