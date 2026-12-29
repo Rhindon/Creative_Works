@@ -34,10 +34,9 @@ Truth be told, I didn't design the current XDG logo. A good friend and fellow in
 
 ### Logo Animations
 
-- [Original XDG Animation (with sound)](videos/Logo_Videos/XDG_Logo_Animation_00_sound.mp4)
-- [XDG Animation with glow effects](videos/Logo_Videos/XDG_Logo_Animation_01.mp4)
-- [XDG Animation with depth perception](videos/Logo_Videos/XDG_Logo_Animation_02.mp4)
-- [XDG Animation with epic arrangement](videos/Logo_Videos/XDG_Logo_Animation_03.mp4)
+I scoured all my files and I was only able to find four videos that had all my logo animations. I did have a game file on Construct 2 that used my _original_ logo design, but I couldn't find it.
+
+- [XDG Logo Animations](videos/Logo_Videos/XDG_Logo_Animation_All.mp4)
 
 ---
 
