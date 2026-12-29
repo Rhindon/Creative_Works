@@ -143,7 +143,7 @@ The environment has had similar challenges. Two primary challenges, actually.
 
 I was striving to strike that feeling of a dark, abandoned house while simultaneously making sure that necessary details were clearly visible. I found that using flat, bright colors for the floor, for example, did make the distinction between the floor, walls, and "ceiling" easier to read, but the bright, single-color floor just wasn't suitable for the dank vibe I wanted for the mansion. I found it extremely difficult to use the right colors (again, even harder when there are only a few of them to begin with!) to add detail and clearly describe the layout at a glance. And also to make sure the characters stood out, too!
 
-
+<img src="images/Busters_Escape/Busters_Escape_Remodel.gif">
 
 ### Lighting and Atmospheric Effects
 
