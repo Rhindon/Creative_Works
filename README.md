@@ -155,7 +155,12 @@ The lightning effect wasn't _hard_, so much as it was tricky. How do I emulate a
 
 ### Promotional Videos
 
-- Buster's Musical Theme
+#### Buster's Musical Theme
+
+Written by a friend who loved "dinking around" on her keyboard, I asked her if she would like to help me write the melody for _Buster's Escape_. Despite lacking any professional tools, she watched some of my earlier gameplay footage, reviewed some classic GameBoy game songs, and came up with a little diddy that...it's just perfect. The lack of remastering - having captured the tune via her cell phone's mic - did not hinder the nostalgic feeling of what a classic action-puzzle game felt like back in the 80s and 90s.
+
+[_Buster's Escape_ Theme Song (YouTube video)](https://www.youtube.com/watch?v=8MbVRTwJNaM)
+
 - Buster's Abilities Showcase
 
 ### Creative Contributions and Collaborations
