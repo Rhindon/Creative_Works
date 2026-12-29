@@ -13,7 +13,6 @@ This section covers some of my additional work as a creative type
 ## Xion Developers Group (XDG)
 
 ![XDG Logo Comparison](videos/Logo_Videos/XDG_Logo_New.png)  
-_Original versus new._
 
 ### The Identity Behind My Work
 
@@ -35,6 +34,8 @@ Truth be told, I didn't design the current XDG logo. A good friend and fellow in
 ### Logo Animations
 
 I scoured all my files and I was only able to find four videos that had all my logo animations. I did have a game file on Construct 2 that used my _original_ logo design, but I couldn't find it.
+
+But here's a short clip showcasing all four back to back.
 
 - [XDG Logo Animations](videos/Logo_Videos/XDG_Logo_Animation_All.mp4)
 
